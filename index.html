@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salon Karim · Coiffeur à Dunkerque</title>
+  <meta name="description" content="Salon Karim, coiffeur homme, femme et enfant à Dunkerque. Coupe, barbe, couleur. Réservation en ligne en quelques secondes.">
+  <meta name="theme-color" content="#0f0f0f">
+  <meta property="og:title" content="Salon Karim · Coiffeur à Dunkerque">
+  <meta property="og:description" content="Votre coupe, sans attendre. Réservez en ligne en quelques secondes.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f0f0f'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23c9a45c'%3EK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <!-- Bandeau démo -->
+  <div class="demo-banner" role="note">
+    <span>Démo Rapidbot – votre site pourrait ressembler à ça</span>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#accueil" class="logo" aria-label="Salon Karim, retour en haut de page">
+        <span class="logo__mark" aria-hidden="true">K</span>
+        <span class="logo__text" data-config="name">Salon Karim</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#prestations">Prestations</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#galerie">Galerie</a></li>
+          <li><a href="#avis">Avis</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#reservation" class="btn btn--gold nav__cta">Réserver</a>
+      </nav>
+
+      <a href="#reservation" class="btn btn--gold btn--sm header__cta">Réserver</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+    <!-- Hero -->
+    <section class="hero" id="accueil">
+      <div class="hero__media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=70"
+             srcset="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=800&q=65 800w,
+                     https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=1600&q=70 1600w,
+                     https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?auto=format&fit=crop&w=2200&q=70 2200w"
+             sizes="100vw" alt="" fetchpriority="high" decoding="async" onerror="this.remove()">
+      </div>
+      <div class="container hero__content">
+        <p class="eyebrow reveal">Coiffeur · Barbier · Dunkerque</p>
+        <h1 class="hero__title reveal">Votre coupe,<br><em>sans attendre.</em></h1>
+        <p class="hero__text reveal">Coupes homme, femme et enfant, barbe et couleur, au cœur de Dunkerque. Réservez votre créneau en ligne en moins d'une minute.</p>
+        <div class="hero__actions reveal">
+          <a href="#reservation" class="btn btn--gold btn--lg">Réserver en ligne</a>
+          <a href="#tarifs" class="btn btn--ghost btn--lg">Voir les tarifs</a>
+        </div>
+        <ul class="hero__stats reveal" aria-label="Le salon en chiffres">
+          <li><strong>4,9/5</strong><span>note moyenne*</span></li>
+          <li><strong>12 ans</strong><span>d'expérience</span></li>
+          <li><strong>7j/7</strong><span>réservation en ligne</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Prestations -->
+    <section class="section" id="prestations">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Nos prestations</p>
+          <h2 class="section__title">Le savoir-faire d'un salon,<br>la précision d'un barbier.</h2>
+          <p class="section__lead">Chaque prestation commence par un vrai diagnostic : on prend le temps de comprendre ce que vous voulez.</p>
+        </header>
+
+        <div class="services">
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+            </div>
+            <h3>Coupe homme</h3>
+            <p>Dégradé, ciseaux ou tondeuse, finitions au rasoir et coiffage. Le classique parfaitement exécuté.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3c-4 0-7 3-7 7v4c0 2 1 4 3 5l1 2h6l1-2c2-1 3-3 3-5v-4c0-4-3-7-7-7Z"/><path d="M9 10c1 1 5 1 6 0"/></svg>
+            </div>
+            <h3>Coupe femme</h3>
+            <p>Shampoing, coupe sur mesure et brushing. Carré, dégradé, frange : on sublime votre style.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 9c0 6 3 11 7 11s7-5 7-11"/><path d="M9 13c1 .7 2 1 3 1s2-.3 3-1"/><path d="M8 4h8"/></svg>
+            </div>
+            <h3>Barbe</h3>
+            <p>Taille, contours au rasoir, serviette chaude et soin hydratant. Une barbe nette et entretenue.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9 15a3 3 0 0 0 3 3"/></svg>
+            </div>
+            <h3>Couleur</h3>
+            <p>Coloration, balayage, mèches et gloss. Des produits professionnels respectueux du cheveu.</p>
+          </article>
+          <article class="service reveal">
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M5 21c0-4 3-6 7-6s7 2 7 6"/><path d="M10 7.5h.01M14 7.5h.01"/></svg>
+            </div>
+            <h3>Enfant</h3>
+            <p>Pour les moins de 12 ans, dans une ambiance détendue. Patience et bonne humeur garanties.</p>
+          </article>
+          <article class="service service--cta reveal">
+            <h3>Pas sûr de votre choix&nbsp;?</h3>
+            <p>Posez votre question à notre assistant, il vous répond tout de suite.</p>
+            <button type="button" class="btn btn--gold btn--sm" data-open-chat>Poser une question</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tarifs -->
+    <section class="section section--dark" id="tarifs">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Tarifs</p>
+          <h2 class="section__title">Des prix clairs,<br>sans surprise.</h2>
+          <p class="section__lead">Tarifs TTC. Shampoing inclus pour toutes les coupes.</p>
+        </header>
+        <div class="pricing reveal" id="pricing">
+          <!-- Rempli automatiquement depuis script.js (CONFIG.services) -->
+        </div>
+        <div class="pricing__cta reveal">
+          <a href="#reservation" class="btn btn--gold btn--lg">Réserver maintenant</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Réservation -->
+    <section class="section" id="reservation">
+      <div class="container container--narrow">
+        <header class="section__head reveal">
+          <p class="eyebrow">Réservation en ligne</p>
+          <h2 class="section__title">Votre rendez-vous<br>en 3 étapes.</h2>
+          <p class="section__lead">Disponible 24h/24. Confirmation immédiate.</p>
+        </header>
+
+        <div class="booking reveal" id="booking">
+          <ol class="booking__steps" aria-hidden="true">
+            <li class="is-active" data-step-dot="1"><span>1</span>Prestation</li>
+            <li data-step-dot="2"><span>2</span>Date &amp; heure</li>
+            <li data-step-dot="3"><span>3</span>Coordonnées</li>
+          </ol>
+
+          <form id="booking-form" novalidate>
+            <!-- Étape 1 -->
+            <fieldset class="booking__panel is-active" data-step="1">
+              <legend class="booking__legend">1. Choisissez une prestation</legend>
+              <div class="choice-grid" id="service-choices"></div>
+            </fieldset>
+
+            <!-- Étape 2 -->
+            <fieldset class="booking__panel" data-step="2">
+              <legend class="booking__legend">2. Choisissez un jour</legend>
+              <div class="days" id="day-choices" role="radiogroup" aria-label="Jours disponibles"></div>
+
+              <div class="slots-wrap" id="slots-wrap" hidden>
+                <p class="booking__sub" id="slots-title">Créneaux disponibles</p>
+                <div class="slots" id="slot-choices" role="radiogroup" aria-labelledby="slots-title"></div>
+              </div>
+
+              <div class="booking__nav">
+                <button type="button" class="btn btn--line" data-back>← Retour</button>
+                <button type="button" class="btn btn--dark" id="to-step-3" disabled>Continuer</button>
+              </div>
+            </fieldset>
+
+            <!-- Étape 3 -->
+            <fieldset class="booking__panel" data-step="3">
+              <legend class="booking__legend">3. Vos coordonnées</legend>
+              <div class="recap" id="recap"></div>
+              <div class="field">
+                <label for="b-name">Prénom et nom</label>
+                <input id="b-name" name="name" type="text" autocomplete="name" required placeholder="Ex. : Julie Martin">
+              </div>
+              <div class="field">
+                <label for="b-phone">Téléphone</label>
+                <input id="b-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="06 12 34 56 78">
+              </div>
+              <p class="form-error" id="form-error" role="alert"></p>
+              <div class="booking__nav">
+                <button type="button" class="btn btn--line" data-back>← Retour</button>
+                <button type="submit" class="btn btn--gold">Confirmer le rendez-vous</button>
+              </div>
+              <p class="booking__note">Démo : aucune donnée n'est envoyée ni enregistrée.</p>
+            </fieldset>
+          </form>
+
+          <!-- Confirmation -->
+          <div class="confirm" id="confirm" hidden tabindex="-1">
+            <div class="confirm__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M5 12.5 10 17.5 19 7"/></svg>
+            </div>
+            <h3>C'est réservé&nbsp;!</h3>
+            <p id="confirm-text"></p>
+            <p class="confirm__small">Un SMS de rappel vous serait envoyé la veille (simulation).</p>
+            <button type="button" class="btn btn--dark" id="booking-reset">Prendre un autre rendez-vous</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galerie -->
+    <section class="section section--soft" id="galerie">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Galerie</p>
+          <h2 class="section__title">L'ambiance du salon.</h2>
+        </header>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--tall reveal" style="--g:linear-gradient(135deg,#1c1a17,#5a4a30)">
+            <img loading="lazy" decoding="async" onerror="this.remove()" alt="Barbier réalisant une coupe dégradée"
+                 src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=65">
+          </figure>
+          <figure class="gallery__item reveal" style="--g:linear-gradient(135deg,#2a2622,#8a7350)">
+            <img loading="lazy" decoding="async" onerror="this.remove()" alt="Intérieur d'un salon de coiffure moderne"
+                 src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=700&q=65">
+          </figure>
+          <figure class="gallery__item reveal" style="--g:linear-gradient(135deg,#3b3229,#c9a45c)">
+            <img loading="lazy" decoding="async" onerror="this.remove()" alt="Coiffeuse réalisant un brushing"
+                 src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=700&q=65">
+          </figure>
+          <figure class="gallery__item reveal" style="--g:linear-gradient(135deg,#141414,#4a3f33)">
+            <img loading="lazy" decoding="async" onerror="this.remove()" alt="Taille de barbe au rasoir"
+                 src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=65">
+          </figure>
+          <figure class="gallery__item gallery__item--tall reveal" style="--g:linear-gradient(135deg,#4a3f33,#e9dcc3)">
+            <img loading="lazy" decoding="async" onerror="this.remove()" alt="Cliente après une coupe et un coiffage"
+                 src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=700&q=65">
+          </figure>
+          <figure class="gallery__item reveal" style="--g:linear-gradient(135deg,#0f0f0f,#6b5a3f)">
+            <img loading="lazy" decoding="async" onerror="this.remove()" alt="Fauteuils de barbier dans un salon"
+                 src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=700&q=65">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avis -->
+    <section class="section" id="avis">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Avis clients</p>
+          <h2 class="section__title">Ils sont repartis<br>avec le sourire.</h2>
+          <p class="demo-tag">Exemples d'avis – site de démonstration</p>
+        </header>
+        <div class="reviews">
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>« Réservé le matin pour le midi, aucune attente. Dégradé impeccable et un vrai sens du détail. »</blockquote>
+            <figcaption><strong>Thomas L.</strong> · Coupe homme</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>« Enfin un salon qui écoute ! Mon balayage est exactement ce que je voulais, lumineux et naturel. »</blockquote>
+            <figcaption><strong>Sarah B.</strong> · Couleur</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="5 étoiles sur 5">★★★★★</div>
+            <blockquote>« Mon fils de 6 ans adore venir. L'équipe est patiente et le résultat toujours au top. »</blockquote>
+            <figcaption><strong>Nadia K.</strong> · Coupe enfant</figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" aria-label="4 étoiles sur 5">★★★★<span class="star-off">★</span></div>
+            <blockquote>« Serviette chaude, rasoir, soin : le rituel barbe vaut vraiment le détour. Je recommande. »</blockquote>
+            <figcaption><strong>Julien D.</strong> · Barbe</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--dark" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section__title">Venez nous voir.</h2>
+        </header>
+        <div class="contact">
+          <div class="contact__info reveal">
+            <h3>Horaires</h3>
+            <table class="hours" id="hours">
+              <caption class="sr-only">Horaires d'ouverture</caption>
+              <tbody><!-- Rempli depuis script.js --></tbody>
+            </table>
+            <h3>Adresse</h3>
+            <p class="contact__line" id="address">12 rue du Port, 59140 Dunkerque</p>
+            <h3>Téléphone</h3>
+            <p class="contact__line"><a id="phone-link" href="tel:+33328000000">03 28 00 00 00</a></p>
+            <div class="contact__actions">
+              <a href="#reservation" class="btn btn--gold">Réserver</a>
+              <a id="directions" class="btn btn--ghost" target="_blank" rel="noopener"
+                 href="https://www.google.com/maps/search/?api=1&query=Dunkerque">Itinéraire</a>
+            </div>
+          </div>
+          <div class="map reveal">
+            <iframe title="Carte Google Maps centrée sur Dunkerque" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                    src="https://maps.google.com/maps?q=Dunkerque%2C%20France&z=14&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#accueil" class="logo logo--footer"><span class="logo__mark" aria-hidden="true">K</span><span class="logo__text" data-config="name">Salon Karim</span></a>
+        <p class="footer__small">Coiffeur · Barbier · Dunkerque</p>
+      </div>
+      <p class="footer__credit">Site de démonstration réalisé par <strong>Rapidbot</strong> · <a href="https://www.instagram.com/rapidbot.ia/" target="_blank" rel="noopener">@rapidbot.ia</a></p>
+      <p class="footer__small">* Données fictives à titre d'exemple. © <span id="year">2026</span> Salon Karim.</p>
+    </div>
+  </footer>
+
+  <!-- Chatbot -->
+  <div class="chat" id="chat">
+    <div class="chat__panel" id="chat-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+      <div class="chat__head">
+        <div class="chat__avatar" aria-hidden="true">K</div>
+        <div>
+          <p class="chat__title" id="chat-title">Assistant Salon Karim</p>
+          <p class="chat__status"><span class="dot"></span> En ligne · répond en 1 seconde</p>
+        </div>
+        <button class="chat__close" id="chat-close" aria-label="Fermer la discussion">×</button>
+      </div>
+      <div class="chat__body" id="chat-body" aria-live="polite"></div>
+      <div class="chat__chips" id="chat-chips"></div>
+      <form class="chat__form" id="chat-form">
+        <label for="chat-input" class="sr-only">Votre message</label>
+        <input id="chat-input" type="text" autocomplete="off" placeholder="Posez votre question…">
+        <button type="submit" aria-label="Envoyer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </div>
+    <button class="chat__bubble" id="chat-toggle" aria-label="Ouvrir l'assistant" aria-expanded="false" aria-controls="chat-panel">
+      <svg class="i-chat" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      <span class="chat__badge" id="chat-badge">1</span>
+    </button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
